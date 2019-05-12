@@ -10,9 +10,16 @@ ZBar is an open source software suite for reading bar codes from various sources
 
 We're about to launch a new ZBar version. This time, the main features are:
 
-- Support for Gtk3 (backward support with Gtk2 will be maintained;
-- Support for Python 3 (backward support with Python2 will be maintained;
+- Support for Gtk3 (backward support with Gtk2 will be maintained.
+    * The Gtk3 feature is enabled with `./configure --with-gtk=gtk3`.
+    * Autodetection with Gtk3 as default is enabled with: `./configure --with-gtk=auto` 
+- Support for Python 3 (backward support with Python2 will be maintained);
+    * The Python 3  feature is enabled with `./configure --with-python=python3`.
+    * Autodetection with Python 3 as default is enabled with: `./configure --with-python=auto` 
+    * A small test script that can be used as an example is provided. It runs with `make check-python`.
 - Support for ZBar Gtk GObject Introspection (GIR). That allows using ZBar Gtk3 widgets on any language that it is compatible with GIR, including python 2 and python 3.
+    * This feature is enabled by default (if the system has the needed dependencies).
+    * You can test this feature by building ZBar with Gtk3 and calling `make check-gi`.
 
 ## ZBar Fedora COPR packages
 
