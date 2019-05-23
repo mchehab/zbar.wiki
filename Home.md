@@ -6,9 +6,9 @@ ZBar is an open source software suite for reading bar codes from various sources
 
 # News
 
-## ZBar 0.23
+## ZBar 0.23 - May, 23 2019
 
-We're about to launch a new ZBar version. This time, the main features are:
+We just released today a new ZBar version. This time, the main features are:
 
 - Support for Gtk3 (backward support with Gtk2 will be maintained.
     * The Gtk3 feature is enabled with `./configure --with-gtk=gtk3`.
@@ -20,6 +20,8 @@ We're about to launch a new ZBar version. This time, the main features are:
 - Support for ZBar Gtk GObject Introspection (GIR). That allows using ZBar Gtk3 widgets on any language that it is compatible with GIR, including python 2 and python 3.
     * This feature is enabled by default (if the system has the needed dependencies).
     * You can test this feature by building ZBar with Gtk3 and calling `make check-gi`.
+
+Fedora 30 packages already available on our COPR site. 
 
 ## ZBar Fedora COPR packages
 
